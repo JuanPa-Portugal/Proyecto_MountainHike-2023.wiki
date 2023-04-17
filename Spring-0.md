@@ -7,7 +7,7 @@
 - Se reviso el documento IEEE830.
 - Debatimos el desarrollo del e-commerce.
 
-## Retrospective [fecha]
+## RETROSPECTIVE [fecha]
 Durante el retrospective del [fecha], el equipo discutió los siguientes temas:
 
 ### Lo que funcionó bien
