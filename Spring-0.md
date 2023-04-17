@@ -7,6 +7,11 @@
 - Se reviso el documento IEEE830.
 - Debatimos el desarrollo del e-commerce.
 
+### *Reunión N°2 - Sábado 15/04
+- Se debatieron Historias de Usuario para el documento IEEE 830
+- Se agregaron Historias de Usuario en el documento IEEE 830
+
+
 ## RETROSPECTIVE [fecha]
 Durante el retrospective del [fecha], el equipo discutió los siguientes temas:
 
