@@ -7,3 +7,4 @@
 - Se reviso el documento IEEE830.
 - Debatimos el desarrollo del e-commerce.
 
+## RETROSPECTIVE
