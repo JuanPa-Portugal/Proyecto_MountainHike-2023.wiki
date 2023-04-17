@@ -8,3 +8,5 @@
 - Debatimos el desarrollo del e-commerce.
 
 ## RETROSPECTIVE
+--Aca crearé el retrospective--
+
