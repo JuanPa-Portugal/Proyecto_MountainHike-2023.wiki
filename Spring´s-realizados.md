@@ -1,1 +1,0 @@
-[Spring 0](https://github.com/JuanPa-Portugal/Proyecto_MountainHike-2023/wiki/%23-Spring-0)
