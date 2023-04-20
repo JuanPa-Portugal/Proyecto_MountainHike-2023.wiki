@@ -34,5 +34,5 @@ Durante el retrospective del 19/04, el equipo discutió los siguientes temas:
 
 ### Acciones a tomar
 - Considerar hacer cambios en los estilos del sitio.
-- Comenzar cuanto antes la creación de diagramas EER (lógico), UML y casos de uso para los cambios discutidos, con el fin de poder iniciar la construcción del nuevo back-end lo antes posible.
+- Comenzar cuanto antes la creación de diagramas EER (lógico), DER, UML y casos de uso para los cambios discutidos, con el fin de poder iniciar la construcción del nuevo back-end lo antes posible.
 - Tener en cuenta para proximos sprint, la creación de un registro de usuario y una tienda para la compra de recorridos con guía.
