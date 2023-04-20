@@ -30,6 +30,7 @@ Durante el retrospective del 19/04, el equipo discutió los siguientes temas:
 
 ### Lo que se puede mejorar
 - Se discutió con el cliente sobre hacer cambios en los estilos, aunque esto tiene una importancia menor que el agregar un registro de usuario y una tienda para la compra de recorridos con guía.
+- Organizar con antelación los temas a tratar en las dailys para optimizar los tiempos de las mismas.
 
 ### Acciones a tomar
 - Implementar un registro de usuario y una tienda para la compra de recorridos con guía.
