@@ -33,6 +33,6 @@ Durante el retrospective del 19/04, el equipo discutió los siguientes temas:
 - Organizar con antelación los temas a tratar en las dailys para optimizar los tiempos de las mismas.
 
 ### Acciones a tomar
-- Implementar un registro de usuario y una tienda para la compra de recorridos con guía.
 - Considerar hacer cambios en los estilos del sitio.
 - Comenzar cuanto antes la creación de diagramas EER (lógico), UML y casos de uso para los cambios discutidos, con el fin de poder iniciar la construcción del nuevo back-end lo antes posible.
+- Tener en cuenta para proximos sprint, la creación de un registro de usuario y una tienda para la compra de recorridos con guía.
