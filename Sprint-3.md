@@ -8,3 +8,8 @@
 
 # dayle domingo 03/06
 * realizamos el cierre del sprint 3
+
+
+# Retrospectiva 04/06
+* se debería mejorar la gestión de organización y tareas para realizar la subida de material al repositorio
+* consultar con el equipo antes de actualizar o avanzar con temas que no corresponden al sprint
