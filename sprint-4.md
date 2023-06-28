@@ -9,8 +9,11 @@
 
 # dayle domingo 18/06
 * realizamos el cierre del sprint 3 con faltantes 
-
+ 
 
 # Retrospectiva 20/06
 * terminado faltantes la disminución de la cantidad de integrantes nos afectó mucho con la finalización del proyecto 
-* 
+* Integrantes que quedaron activos en el proyecto:
+- Ezequiel Falzoi
+- Florencia Morisse
+ - Soledad Peralta
